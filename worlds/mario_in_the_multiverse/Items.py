@@ -101,6 +101,8 @@ valid_first_world_indices = [
 ]
 
 def create_all_items(world: MitmWorld) -> None:
+    total_stars_in_pool = 123
+
     itempool: list[Item] = [
         world.create_item("Cutter"),
         world.create_item("Bubble Hat"),
@@ -134,6 +136,7 @@ def create_all_items(world: MitmWorld) -> None:
         itempool.append(world.create_item("Lon Lon Milk"))
         itempool.append(world.create_item("Magic Mirror"))
         itempool.append(world.create_item("Atreus' Artifact"))
+        total_stars_in_pool -= 1
 
     if world.options.keysanity:
         itempool.append(world.create_item("Blue Skull Key"))
@@ -141,7 +144,7 @@ def create_all_items(world: MitmWorld) -> None:
         itempool.append(world.create_item("Boat Key"))   
 
     # Add all stars to the item pool (Subtract excess stars if items>checks)
-    for i in range(120):
+    for i in range(total_stars_in_pool):
         itempool.append(world.create_item("Power Star") )
 
     # Tally up all items

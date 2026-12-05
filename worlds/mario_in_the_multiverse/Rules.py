@@ -206,10 +206,20 @@ def set_all_rules(world: MitmWorld) -> None:
     # Misc Rules
     world.set_rule(world.get_location("Red Skull Key"), Has("Blue Skull Key"))
     world.set_rule(world.get_location("Boat Key"), Has("Shock Rocket"))
+    world.set_rule(world.get_location("Metaxy Isles Red Coin Star"), Has("Doom Shotgun"))
 
     # Rule to complete game
     world.set_completion_rule(Has("Power Star", count = world.options.stars_to_win.value ) & Has("Atreus' Artifact") &
 
-    # All abilities required to beat centrum omnium
+    # All abilities required to beat centrum omnium ()
+    Has("Pizza Knight") & Has("Bubble Hat") & Has("Aku Aku") & Has("Phasewalk") & Has("Shock Rocket")
+    & Has("HM Fly") & Has("Inkling") & Has("Hamster Ball") & Has("Gadget Watch") & need_rope_cut)
+
+
+
+    # (And by extension, the centrum omnium red coins)
+    world.set_rule(world.get_location("Centrum Omnium Red Coin Star"), Has("Power Star", count = world.options.stars_to_win.value ) & Has("Atreus' Artifact") &
+
+    # All abilities required to beat centrum omnium only
     Has("Pizza Knight") & Has("Bubble Hat") & Has("Aku Aku") & Has("Phasewalk") & Has("Shock Rocket")
     & Has("HM Fly") & Has("Inkling") & Has("Hamster Ball") & Has("Gadget Watch") )

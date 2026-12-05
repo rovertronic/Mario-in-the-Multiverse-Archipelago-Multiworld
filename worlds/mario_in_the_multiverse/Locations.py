@@ -17,6 +17,9 @@ LOCATION_NAME_TO_ID = {
     "Shop Item 4" : 4,
     "Shop Item 5" : 5,
 
+    "Metaxy Isles Red Coin Star" : 138,
+    "Centrum Omnium Red Coin Star" : 129,
+
     "Cutter" : 140,
     "Bubble Hat" : 141,
     "Inkling" : 142,
@@ -91,6 +94,9 @@ def create_regular_locations(world: MitmWorld) -> None:
         world.get_region(level).locations.append(MitmLocation(world.player, location_name, world.location_name_to_id[location_name], world.get_region(level)) )
 
     # Manual Locations
+    world.main_region.locations.append(MitmLocation(world.player, "Metaxy Isles Red Coin Star", world.location_name_to_id["Metaxy Isles Red Coin Star"], world.main_region) )
+    world.main_region.locations.append(MitmLocation(world.player, "Centrum Omnium Red Coin Star", world.location_name_to_id["Centrum Omnium Red Coin Star"], world.main_region) )
+
     world.get_region("DOOM").locations.append(MitmLocation(world.player, "Blue Skull Key", world.location_name_to_id["Blue Skull Key"], world.get_region("DOOM")) )
     world.get_region("DOOM").locations.append(MitmLocation(world.player, "Red Skull Key", world.location_name_to_id["Red Skull Key"], world.get_region("DOOM")) )
     world.get_region("From Russia With Love").locations.append(MitmLocation(world.player, "Boat Key", world.location_name_to_id["Boat Key"], world.get_region("From Russia With Love")) )

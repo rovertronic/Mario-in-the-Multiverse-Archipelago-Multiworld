@@ -42,4 +42,4 @@ class MitmOptions(PerGameCommonOptions):
     item_levels : ItemLevels
     shopsanity : Shopsanity
     keysanity : Keysanity
-    death_link: DeathLink
+#   death_link: DeathLink

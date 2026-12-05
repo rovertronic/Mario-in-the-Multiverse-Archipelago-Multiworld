@@ -1,7 +1,6 @@
 import asyncio
 
 from .PyMemoryEditor import OpenProcess
-from .PyMemoryEditor import ProcessOperationsEnum
 
 import CommonClient
 from CommonClient import CommonContext, server_loop, get_base_parser, handle_url_arg

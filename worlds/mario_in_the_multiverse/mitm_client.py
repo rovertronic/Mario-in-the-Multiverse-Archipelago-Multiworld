@@ -11,6 +11,7 @@ from typing import TYPE_CHECKING, Any
 import colorama
 
 import logging
+import sys
 
 
 archipelago_buffer_start = 0x0
@@ -114,7 +115,8 @@ class MitmContext(CommonContext):
         logging.getLogger("Client").info("Waiting for Mario in the Multiverse in Retroarch.exe")
         while True:
             try:
-                process = OpenProcess(name = "retroarch.exe")
+                process_name = "retroarch.exe" if sys.platform == "win32" else "retroarch"
+                process = OpenProcess(name=process_name)
                 matches = list(process.search_by_value(str, value = n64_string("MITM AP BUFFER  ")))
 
                 if len(matches) == 0:

@@ -1,3 +1,14 @@
+# Mario in the Multiverse
+Instructions to run the MitM AP client:
+1) Download files from [releases.](https://github.com/rovertronic/Mario-in-the-Multiverse-Archipelago-Multiworld/releases)
+2) Install mario_in_the_multiverse.apworld
+3) Run the Mario in the Multiverse client from the Archipelago Launcher
+4) Run mitm_ap.bps in [Parallel Launcher](https://parallel-launcher.gitlab.io/) with the same settings as vanilla MitM
+* The Mario in the Multiverse AP Client will automatically find retroarch.exe launched by Parallel Launcher
+5) Connect to the multiworld and enjoy!
+
+Source code for the ROM itself can be found [here.](https://github.com/rovertronic/Mario-in-the-Multiverse/tree/archipelago)
+
 # [Archipelago](https://archipelago.gg) ![Discord Shield](https://discordapp.com/api/guilds/731205301247803413/widget.png?style=shield) | [Install](https://github.com/ArchipelagoMW/Archipelago/releases)
 
 Archipelago provides a generic framework for developing multiworld capability for game randomizers. In all cases,
